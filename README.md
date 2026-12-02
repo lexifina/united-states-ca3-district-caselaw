@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Third Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Third Circuit, United States, which global-law reads at `united-states/ca3-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Third Circuit, United States, which global-law reads at `united-states/federal/ca3-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Third Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 52,701 decisions from 1783-05-01 to the end of the source (F. Supp., F. Supp. 2d, F., F.R.D., F. Supp. 3d, F. Cas., B.R., F.2d, U.S., E.D. Pa., Pa. D. & C., Foster and 3 more).
